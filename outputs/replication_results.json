@@ -1,0 +1,74 @@
+{
+  "slide7": {
+    "high_qe_rate": 0.9497,
+    "low_qe_rate": 0.2494,
+    "gap_pp": 70.0,
+    "OR": 56.7,
+    "ci_lo": 46.8,
+    "ci_hi": 68.7,
+    "n_high": 4199,
+    "n_low": 1175
+  },
+  "slide8_decades": [
+    {
+      "decade": "1980s",
+      "or_val": 6.8,
+      "high_rate": 0.806,
+      "low_rate": 0.361,
+      "n_high": 31,
+      "n_low": 36
+    },
+    {
+      "decade": "1990s",
+      "or_val": 17.9,
+      "high_rate": 0.901,
+      "low_rate": 0.336,
+      "n_high": 1480,
+      "n_low": 593
+    },
+    {
+      "decade": "2000s",
+      "or_val": 147.4,
+      "high_rate": 0.972,
+      "low_rate": 0.185,
+      "n_high": 1055,
+      "n_low": 357
+    },
+    {
+      "decade": "2010s",
+      "or_val": 726.8,
+      "high_rate": 0.984,
+      "low_rate": 0.076,
+      "n_high": 1529,
+      "n_low": 185
+    }
+  ],
+  "slide9_adb": {
+    "n": 2354,
+    "gap_pp": 59.9,
+    "OR": 16.1,
+    "r": 0.521,
+    "wb_r": 0.675,
+    "combined_n": 12649
+  },
+  "slide6_id": {
+    "placebo_own_r": 0.675,
+    "placebo_next_r": 0.078,
+    "iv_F": 7059.7,
+    "beta_ols": 0.6566,
+    "beta_iv": 0.5538
+  },
+  "slide10_financial": {
+    "r_sq_size_qe": 0.0137,
+    "attenuation_pct": 0.5,
+    "n_merged": 10295
+  },
+  "slide11_cost": {
+    "sym_avg_commit": 129.7,
+    "ext_avg_commit": 83.2,
+    "cost_per_success_sym": 136.6,
+    "cost_per_success_ext": 333.8,
+    "ratio": 2.4,
+    "waste_B": 0.0
+  }
+}

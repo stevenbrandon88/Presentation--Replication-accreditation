@@ -1,0 +1,9 @@
+# Design Quality and Development Project Outcomes — Replication Requirements
+# Python 3.8+ required
+
+# Core (required — Excel reading)
+openpyxl>=3.0.0
+
+# Strongly recommended (enables exact p-values and additional statistics)
+numpy>=1.20.0
+scipy>=1.7.0
